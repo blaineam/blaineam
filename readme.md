@@ -7,6 +7,8 @@
 
 - 📱 20+ apps shipped across iOS, macOS, Android, Windows and the web: [wemiller.com/apps](https://wemiller.com/apps/)
 
+- 🔒 My public repos get AI-assisted security audits, fixed until clean and date-stamped: [audit ledger and method](security-audits/README.md)
+
 - 💬 Ask me about **streaming data, Kubernetes platforms, observability, system architecture and DevOps**
 
 - 📫 Reach me at **blaine@wemiller.com** or on [LinkedIn](https://www.linkedin.com/in/millerblaine/)

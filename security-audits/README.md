@@ -43,7 +43,7 @@ unaddressed finding. No leaked live secrets were found in any tree or git histor
 | [Tessera](https://github.com/blaineam/Tessera) | 1 | owner action pending | none (no code change) |
 | [Tom](https://github.com/blaineam/Tom) | 2 | clean | Medium (compose server traversal) |
 | [ari-media-models](https://github.com/blaineam/ari-media-models) | 2 | owner action pending | Medium (torch.load) |
-| [benro-polaris-firmware-patcher](https://github.com/blaineam/benro-polaris-firmware-patcher) | 2 | owner action pending | Medium (CORS/CSRF on httpd) |
+| [benro-polaris-firmware-patcher](https://github.com/blaineam/benro-polaris-firmware-patcher) | 3 | clean (2026-12-12) | Medium (CORS/CSRF on httpd; unverified build downloads) |
 
 Skipped: forks, archived repos, two Advent of Code repos and this profile repo.
 

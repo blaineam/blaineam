@@ -32,7 +32,7 @@ unaddressed finding. No leaked live secrets were found in any tree or git histor
 | [ruffle-me](https://github.com/blaineam/ruffle-me) | 2 | clean | Medium (Ruffle without SRI) |
 | [shopify-ultimate-component](https://github.com/blaineam/shopify-ultimate-component) | 1 | clean | none |
 | [Shepherd](https://github.com/blaineam/Shepherd) | 2 | clean, accepted risks | Low |
-| [CalypsDoH](https://github.com/blaineam/CalypsDoH) | 2 | owner action pending | Medium (installer command injection) |
+| [CalypsDoH](https://github.com/blaineam/CalypsDoH) | 3 | clean (2026-12-12) | Medium (installer command injection, unverified installer binaries) |
 | [enter-space-light](https://github.com/blaineam/enter-space-light) | 2 | clean, accepted risks | Medium (restore path traversal) |
 | [Lathe](https://github.com/blaineam/Lathe) | 2 | clean, accepted risks | Medium (download name traversal) |
 | [cyclone](https://github.com/blaineam/cyclone) | 2 | clean, accepted risks | Medium (unverified rclone download) |

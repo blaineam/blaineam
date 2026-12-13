@@ -47,6 +47,9 @@ unaddressed finding. No leaked live secrets were found in any tree or git histor
 
 Skipped: forks, archived repos, two Advent of Code repos and this profile repo.
 
+## Repository protections (2026-12-13)
+Across all audited repos: the default branch cannot be deleted or force-pushed, release tags cannot be deleted or moved, and GitHub Actions must be pinned to commit SHAs. Rule definitions and the apply script are in the maintainer's private ledger.
+
 ## Re-running
 Give AUDIT-PROMPT.md to a worker per repo (fill in OWNER/REPO). It reads the previous
 `SECURITY-AUDIT.md`, audits again, fixes what it finds, loops until a clean pass, and appends a

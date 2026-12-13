@@ -14,7 +14,7 @@ unaddressed finding. No leaked live secrets were found in any tree or git histor
 | Repo | Passes | Status | Highest severity fixed |
 |---|---|---|---|
 | [Haven](https://github.com/blaineam/Haven) | 2 | owner action pending | High (media-ref traversal, relay no-logs breakage, sibling relay overwrite, serde_json) |
-| [Blip](https://github.com/blaineam/Blip) | 2 + CI follow-up | clean, accepted risks | Medium (helper TOTP per-install key, serde_json) |
+| [Blip](https://github.com/blaineam/Blip) | 2 + CI follow-up | clean, accepted risks | Medium (helper TOTP per-install key, serde_json); iOS ATS tightened 2026-12-13 |
 | [Scripture-Alone](https://github.com/blaineam/Scripture-Alone) | 2 | clean, accepted risks | Low |
 | [SnapEye](https://github.com/blaineam/SnapEye) | 2 | clean, accepted risks | Medium (serde_json) |
 | [Glint](https://github.com/blaineam/Glint) | 2 | clean, accepted risks | Low |

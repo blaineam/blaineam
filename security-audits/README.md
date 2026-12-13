@@ -40,7 +40,7 @@ unaddressed finding. No leaked live secrets were found in any tree or git histor
 | [AstroSynth](https://github.com/blaineam/AstroSynth) | 2 | clean | Low |
 | [MediaStream](https://github.com/blaineam/MediaStream) | 2 | clean, accepted risks | Low |
 | [MillerKit](https://github.com/blaineam/MillerKit) | 2 | clean | Low |
-| [Tessera](https://github.com/blaineam/Tessera) | 2 | fixed in code 2026-12-10 | Medium (activation HMAC did not bind license_id) |
+| [Tessera](https://github.com/blaineam/Tessera) | 2 | fixed and deployed 2026-12-12 | Medium (activation HMAC did not bind license_id) |
 | [Tom](https://github.com/blaineam/Tom) | 2 | clean | Medium (compose server traversal) |
 | [ari-media-models](https://github.com/blaineam/ari-media-models) | 2 | owner action pending | Medium (torch.load) |
 | [benro-polaris-firmware-patcher](https://github.com/blaineam/benro-polaris-firmware-patcher) | 3 | clean (2026-12-12) | Medium (CORS/CSRF on httpd; unverified build downloads) |
